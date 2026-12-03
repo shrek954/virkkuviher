@@ -206,7 +206,7 @@
     width: 100%;
   }
 }
-/* Products */
+/* Products cards */
 
 .products {
   padding: 6rem 4rem;
@@ -520,3 +520,369 @@
     justify-content: center;
   }
 }
+.nav-button {
+  background: none;
+
+  border: none;
+
+  cursor: pointer;
+
+  color: #2b2b2b;
+
+  font-size: 1rem;
+
+  font-weight: 500;
+
+  font-family: inherit;
+}
+
+.nav-button:hover {
+  color: #55754c;
+}
+
+/* MEISTÄ-SIVU */
+
+.about-page {
+  padding: 7rem 4rem 6rem;
+  background: #f7f3ed;
+}
+
+.about-content {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 4rem;
+  align-items: center;
+}
+
+.about-text h1 {
+  font-size: 4rem;
+  color: #1f1f1f;
+
+  margin-bottom: 2rem;
+}
+
+.about-text p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+
+  color: #444;
+
+  margin-bottom: 1.5rem;
+}
+
+.about-button {
+  background: #55754c;
+  color: white;
+
+  border: none;
+  border-radius: 999px;
+
+  padding: 1rem 2rem;
+
+  cursor: pointer;
+
+  font-size: 1rem;
+}
+
+.about-image img {
+  width: 100%;
+  display: block;
+
+  border-radius: 32px;
+}
+
+.values-section {
+  background: #e8dfcf;
+
+  padding: 6rem 4rem;
+
+  text-align: center;
+}
+
+.values-section h2 {
+  font-size: 3rem;
+
+  margin-bottom: 4rem;
+}
+
+.values-grid {
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 2rem;
+}
+
+.value-card {
+  background: #f7f3ed;
+
+  padding: 2rem;
+
+  border-radius: 24px;
+
+  text-align: center;
+
+  box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+}
+
+.value-icon {
+  width: 70px;
+  height: 70px;
+
+  margin: 0 auto 1.5rem;
+
+  border-radius: 50%;
+
+  background: white;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  font-size: 2rem;
+}
+
+@media (max-width: 768px) {
+  .about-content {
+    grid-template-columns: 1fr;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.contact-page {
+  background: #f7f3ed;
+
+  padding: 8rem 4rem 6rem;
+}
+
+.contact-grid {
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 4rem;
+
+  align-items: start;
+}
+
+.contact-form {
+  background: white;
+
+  padding: 2rem;
+
+  border-radius: 24px;
+
+  box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+}
+
+.contact-form h2 {
+  margin-bottom: 2rem;
+}
+
+.contact-form label {
+  display: block;
+
+  margin-bottom: 0.5rem;
+
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+
+  padding: 1rem;
+
+  border: 1px solid #ddd;
+
+  border-radius: 18px;
+
+  margin-bottom: 1.5rem;
+}
+
+.contact-button {
+  width: 100%;
+
+  background: #55754c;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 999px;
+
+  padding: 1rem;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.contact-info h1 {
+  font-size: 4rem;
+
+  margin-bottom: 2rem;
+}
+
+.contact-info p {
+  line-height: 1.8;
+
+  margin-bottom: 2rem;
+}
+
+.info-item {
+  margin-bottom: 1rem;
+
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-info h1 {
+    font-size: 2.8rem;
+  }
+}
+.shop-page {
+  max-width: 1400px;
+
+  margin: 0 auto;
+
+  padding: 8rem 2rem 6rem;
+
+  background: #f7f3ed;
+
+  min-height: 100vh;
+}
+
+.shop-page h1 {
+  text-align: center;
+
+  font-size: 4rem;
+
+  margin-bottom: 1rem;
+}
+
+.shop-description {
+  max-width: 700px;
+  margin-bottom: 3rem;
+
+  line-height: 1.7;
+
+  color: #444;
+}
+
+.product-filters {
+  display: flex;
+
+  gap: 1rem;
+
+  flex-wrap: wrap;
+
+  margin-bottom: 3rem;
+}
+
+.product-filters button {
+  border: 1px solid #55754c;
+
+  background: white;
+
+  color: #55754c;
+
+  border-radius: 999px;
+
+  padding: 0.8rem 1.4rem;
+
+  cursor: pointer;
+}
+
+.product-filters .active {
+  background: #55754c;
+  color: white;
+}
+
+.shop-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 2rem;
+
+  max-width: 1400px;
+
+  margin: 3rem auto 0;
+}
+
+.shop-card img {
+  width: 100%;
+
+  height: 220px;
+
+  display: block;
+
+  object-fit: cover;
+}
+
+.shop-card {
+  background: white;
+
+  border-radius: 28px;
+
+  overflow: hidden;
+
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+.shop-card img {
+  width: 100%;
+  height: 250px;
+
+  object-fit: cover;
+}
+
+.shop-info {
+  padding: 1.5rem;
+}
+
+.category {
+  color: #777;
+  font-size: 0.9rem;
+}
+
+.shop-info h3 {
+  margin: 1rem 0;
+}
+
+.shop-info button {
+  width: 100%;
+
+  background: #55754c;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 999px;
+
+  padding: 1rem;
+
+  cursor: pointer;
+}
+

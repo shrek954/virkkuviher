@@ -1,5 +1,11 @@
 import "./App.css";
 
+import { useState } from "react";
+
+import Kauppa from "./Kauppa.jsx";
+import Meista from "./Meista.jsx";
+import Yhteystiedot from "./Yhteystiedot.jsx";
+
 import heroImage from "./assets/hero.jpg";
 import sammalImage from "./assets/sammal.jpg";
 import aaltoImage from "./assets/aalto.jpg";
@@ -8,6 +14,20 @@ import lahjaImage from "./assets/lahja-pieni.jpg";
 import bannerImage from "./assets/banner.jpg";
 
 function App() {
+  const [page, setPage] = useState("home");
+
+  if (page === "kauppa") {
+    return <Kauppa setPage={setPage} />;
+  }
+
+  if (page === "meista") {
+    return <Meista setPage={setPage} />;
+  }
+
+  if (page === "yhteystiedot") {
+    return <Yhteystiedot setPage={setPage} />;
+  }
+
   return (
     <>
       <header className="navbar">
@@ -16,10 +36,29 @@ function App() {
         </div>
 
         <nav className="nav-links">
-          <a href="#tuotteet">Kauppa</a>
-          <a href="#meista">Meistä</a>
-          <a href="#yhteystiedot">Yhteystiedot</a>
-        </nav>
+
+  <button
+    className="nav-button"
+    onClick={() => setPage("kauppa")}
+  >
+    Kauppa
+  </button>
+
+  <button
+    className="nav-button"
+    onClick={() => setPage("meista")}
+  >
+    Meistä
+  </button>
+
+  <button
+    className="nav-button"
+    onClick={() => setPage("yhteystiedot")}
+  >
+    Yhteystiedot
+  </button>
+
+</nav>
 
         <div className="cart">
           🛒
@@ -47,13 +86,19 @@ function App() {
           </p>
 
           <div className="buttons">
-            <button className="primary">
-              Tutustu tuotteisiin
-            </button>
+            <button
+  className="primary"
+  onClick={() => setPage("kauppa")}
+>
+  Tutustu tuotteisiin
+</button>
 
-            <button className="secondary">
-              Meidän tarinamme
-            </button>
+            <button
+  className="secondary"
+  onClick={() => setPage("meista")}
+>
+  Meidän tarinamme
+</button>
           </div>
         </div>
       </section>
