@@ -885,4 +885,14 @@
 
   cursor: pointer;
 }
+.success-message {
+  margin-top: 1rem;
 
+  text-align: center;
+
+  color: #55754c;
+
+  font-weight: 600;
+
+  font-size: 1rem;
+}

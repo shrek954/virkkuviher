@@ -12,11 +12,11 @@ function Meista({ setPage }) {
         <nav className="nav-links">
 
   <button
-    className="nav-button"
-    onClick={() => setPage("home")}
-  >
-    Kauppa
-  </button>
+  className="nav-button"
+  onClick={() => setPage("kauppa")}
+>
+  Kauppa
+</button>
 
   <span>Meistä</span>
 
@@ -55,9 +55,12 @@ function Meista({ setPage }) {
               persoonallisuutta ja ripauksen vihreyttä.
             </p>
 
-            <button className="about-button">
-              Tutustu tuotteisiin
-            </button>
+            <button
+  className="about-button"
+  onClick={() => setPage("kauppa")}
+>
+  Tutustu tuotteisiin
+</button>
           </div>
 
           <div className="about-image">

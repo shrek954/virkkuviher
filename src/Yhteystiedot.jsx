@@ -1,6 +1,8 @@
+import { useState } from "react";
 import "./App.css";
 
 function Yhteystiedot({ setPage }) {
+    const [sent, setSent] = useState(false);
   return (
     <>
       <header className="navbar">
@@ -46,10 +48,19 @@ function Yhteystiedot({ setPage }) {
             <label>Viesti</label>
             <textarea rows="6"></textarea>
 
-            <button className="contact-button">
-              Lähetä viesti
+            <button
+            className="contact-button"
+         onClick={() => setSent(true)}
+            >
+          Lähetä viesti
             </button>
-          </div>
+
+            {sent && (
+            <p className="success-message">
+              ✅ Kiitos yhteydenotostasi!</p>
+)}
+
+</div>
 
           <div className="contact-info">
             <h1>Yhteystiedot</h1>
