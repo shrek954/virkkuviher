@@ -227,10 +227,28 @@ function App() {
 </div>
 
     <div className="footer-links">
-      <a href="#">Toimitustiedot</a>
-      <a href="#">Tietosuojaseloste</a>
-    </div>
+  <button
+    className="nav-button"
+    onClick={() =>
+      alert(
+        "Toimitusaika 3–7 arkipäivää.\nToimituskulut 5,90 €.\nYli 50 € tilaukset toimitetaan veloituksetta."
+      )
+    }
+  >
+    Toimitustiedot
+  </button>
 
+  <button
+    className="nav-button"
+    onClick={() =>
+      alert(
+        "Virkkuviher käsittelee yhteystietoja vain asiakaspalvelua ja tilausten käsittelyä varten. Tietoja ei luovuteta kolmansille osapuolille."
+      )
+    }
+  >
+    Tietosuojaseloste
+  </button>
+</div>
     <div className="footer-social">
       <p>🪴 Kasvi-ideat</p>
       <p>🧶 Virkkausvinkit</p>
